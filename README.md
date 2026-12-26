@@ -109,7 +109,7 @@ Docs/                      the documentation set
 All code is **written fresh for this project** — no third-party code, no copied
 game assets.
 
-MetalTerrain is released under a permissive MIT-style grant: use it in personal
+MetalTerrain is released under the Apache License 2.0: use it in personal
 or commercial apps, modify it, redistribute it, with attribution. See
 [LICENSE](LICENSE).
 
